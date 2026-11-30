@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f7fa;
+    font-family: Arial, sans-serif;
+}
+
+
+.mm1 {
+    width: 100%;
+    padding: 7px 10px;
+}
+
+
+
+.mm2 {
+    width: 100%;
+    max-width: 960px;
+    min-height: 43px;
+    margin: 0 auto;
+    padding: 5px 10px 5px 15px;
+
+    background-color: white;
+    border-radius: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.mm3 {
+    width: 75px;
+    height: 30px;
+    flex-shrink: 0;
+}
+
+
+
+.mm4 {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.mm4 a {
+    text-decoration: none;
+    color: #34364a;
+    font-size: 11px;
+}
+
+
+
+.mm5 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mm5 a {
+    text-decoration: none;
+    color: #34364a;
+    font-size: 11px;
+}
+
+
+
+.mm6 {
+    background-color: #32b9e9;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 18px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+
+
+.mm7 {
+    display: none;
+}
+
+
+
+.mm8 {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    .mm1 {
+        padding: 7px 10px;
+    }
+
+    .mm2 {
+        width: 100%;
+        max-width: 100%;
+        min-height: 67px;
+        padding: 7px 15px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        position: relative;
+    }
+
+
+
+    .mm3 {
+        width: 70px;
+        height: 30px;
+    }
+
+    
+
+    .mm4 {
+        display: none;
+    }
+
+    .mm5 {
+        display: none;
+    }
+
+    
+
+    .mm7 {
+        display: block;
+
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+
+        background-color: #32b9e9;
+        color: white;
+        border: none;
+        border-radius: 30px;
+
+        padding: 12px 23px;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    
+
+    .mm8 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+
+        width: 25px;
+    }
+
+    .mm8::before {
+        content: "";
+        width: 23px;
+        height: 3px;
+        background-color: orangered;
+        border-radius: 5px;
+    }
+
+    .mm9,
+    .mm10 {
+        width: 23px;
+        height: 3px;
+        background-color: orangered;
+        border-radius: 5px;
+    }
+
+}
