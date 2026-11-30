@@ -1288,3 +1288,86 @@ body {
     }
 }
 
+
+
+
+
+
+
+.vv {
+    width: 100%;
+    padding: 40px 20px;
+    background: #f8f7fb;
+}
+
+.vv1 {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.vv2 {
+    width: 100%;
+    background: #eaf3f6;
+    border-radius: 25px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.vv2 img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.vv2 p {
+    flex: 1;
+    color: #50566a;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.vv2 button {
+    background: #fa5126;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 35px;
+    font-size: 13px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+
+    .vv {
+        padding: 15px 2px;
+    }
+
+    .vv2 {
+        flex-direction: column;
+        padding: 20px 12px;
+        gap: 12px;
+        border-radius: 20px;
+    }
+
+    .vv2 img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .vv2 p {
+        font-size: 11px;
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    .vv2 button {
+        width: 100%;
+        padding: 12px;
+        font-size: 12px;
+    }
+}
+
