@@ -181,3 +181,174 @@ body {
     }
 
 }
+
+
+
+
+
+
+
+/* SECTION 2 */
+
+.mm12 {
+    width: 100%;
+    background-color: #f1f7fa;
+    padding: 35px 15px 15px;
+    position: relative;
+}
+
+.mm13 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Left Content */
+
+.mm14 {
+    width: 50%;
+}
+
+.mm14 h1 {
+    color: #272940;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.mm14 h1 b {
+    color: #272940;
+    font-style: italic;
+}
+
+.mm15 {
+    width: 100%;
+    max-width: 420px;
+    height: 1px;
+    background-color: #dce3e7;
+    margin: 18px 0 10px;
+}
+
+.mm14 p {
+    color: #45465a;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mm16 {
+    margin-top: 12px;
+    padding: 15px 30px;
+
+    background-color: #ff5025;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Right Image */
+
+.mm17 {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mm17 img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Bottom Arrow */
+
+.mm18 {
+    width: 45px;
+    height: 30px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 0 0 25px 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mm19 {
+    width: 23px;
+    height: 23px;
+    background-color: white;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #272940;
+    font-size: 19px;
+}
+
+/* MOBILE VERSION */
+
+@media (max-width: 600px) {
+
+    .mm12 {
+        padding: 15px 10px 0;
+    }
+
+    .mm13 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .mm14 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .mm14 h1 {
+        font-size: 18px;
+        line-height: 1.15;
+    }
+
+    .mm15 {
+        margin: 12px auto 8px;
+    }
+
+    .mm14 p {
+        font-size: 9px;
+        line-height: 1.5;
+    }
+
+    .mm16 {
+        width: 100%;
+        padding: 15px 10px;
+        margin-top: 12px;
+        font-size: 12px;
+    }
+
+    .mm17 {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    .mm17 img {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .mm18 {
+        margin-top: 5px;
+    }
+
+}
+
